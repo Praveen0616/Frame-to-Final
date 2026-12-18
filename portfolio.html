@@ -2,29 +2,43 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Portfolio | Frame to Final</title>
+  <title>Wedding Film & Reel Editing Portfolio | Frame to Final</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta property="og:title" content="Portfolio | Praveen">
+  <meta name="description" content="Watch cinematic wedding films, pre-wedding edits and Instagram reels edited by Frame to Final for wedding videographers and studios.">
+  <meta name="theme-color" content="#050505">
+  <link rel="canonical" href="https://frametofinal.vercel.app/portfolio">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Frame to Final">
+  <meta property="og:url" content="https://frametofinal.vercel.app/portfolio">
+  <meta property="og:title" content="Portfolio | Frame to Final">
   <meta property="og:description" content="Cinematic wedding films and high-performing reels.">
-  <meta property="og:image" content="N&N PREWED thumb.jpg">
+  <meta property="og:image" content="https://frametofinal.vercel.app/Thumbnails/N%26N%20PREWED%20thumb.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Portfolio | Frame to Final">
+  <meta name="twitter:description" content="Cinematic wedding films and high-performing reels.">
+  <meta name="twitter:image" content="https://frametofinal.vercel.app/Thumbnails/N%26N%20PREWED%20thumb.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/style.css">
+  <noscript><style>body{opacity:1}.fade-in,.video-card{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header>
-  <a href="index.html" class="logo">PRAVEEN</a>
-  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
-  <nav id="navMenu">
-    <a href="index.html">Home</a>
-    <a href="portfolio.html" class="active">Portfolio</a>
-    <a href="about.html">About</a>
-    <a href="services.html">Services</a>
-    <a href="contact.html" class="nav-cta">Start a Project</a>
+  <a href="/" class="logo">FRAME TO FINAL</a>
+  <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">☰</button>
+  <nav id="navMenu" aria-label="Main">
+    <a href="/">Home</a>
+    <a href="/portfolio" class="active" aria-current="page">Portfolio</a>
+    <a href="/about">About</a>
+    <a href="/services">Services</a>
+    <a href="/contact" class="nav-cta">Start a Project</a>
   </nav>
 </header>
+
+<main id="main">
 
 <section class="portfolio-page">
   <div class="container">
@@ -33,31 +47,31 @@
     <p class="section-sub fade-in" style="margin:0 auto;">Real projects. Real clients. Real results.</p>
 
     <div class="filters fade-in">
-      <button onclick="filterSelection('all',this)" class="active">All</button>
-      <button onclick="filterSelection('wedding',this)">Wedding</button>
-      <button onclick="filterSelection('reels',this)">Reels</button>
+      <button type="button" onclick="filterSelection('all',this)" class="active" aria-pressed="true">All</button>
+      <button type="button" onclick="filterSelection('wedding',this)" aria-pressed="false">Wedding</button>
+      <button type="button" onclick="filterSelection('reels',this)" aria-pressed="false">Reels</button>
     </div>
 
     <div id="cinematicWrapper">
       <h3 class="section-title">Cinematic Films</h3>
       <div class="portfolio-grid cinematic-grid">
 
-       <div class="video-card wedding" onclick="openVimeo('1175861470')">
-          <iframe class="preview-video" src="https://player.vimeo.com/video/1175861470?controls=0&muted=1&loop=1" frameborder="0" allow="autoplay; fullscreen" loading="lazy"></iframe>
-          <img src="Thumbnails/Mani Wed thumb.jpg" class="thumb" loading="lazy">
-          <div class="overlay">▶ Play</div>
+       <div class="video-card wedding" role="button" tabindex="0" data-vimeo="1175861470" aria-label="Play: Mani wedding film">
+          <iframe class="preview-video" data-src="https://player.vimeo.com/video/1175861470?controls=0&muted=1&loop=1" title="Preview: Mani wedding film" tabindex="-1" aria-hidden="true" frameborder="0" allow="autoplay; fullscreen"></iframe>
+          <img src="Thumbnails/Mani Wed thumb.jpg" class="thumb" alt="Mani wedding film thumbnail" loading="lazy">
+          <div class="overlay" aria-hidden="true">▶ Play</div>
         </div>
 
-        <div class="video-card wedding" onclick="openVimeo('1175862897')">
-          <iframe class="preview-video" src="https://player.vimeo.com/video/1175862897?controls=0&muted=1&loop=1" frameborder="0" allow="autoplay; fullscreen" loading="lazy"></iframe>
-          <img src="Thumbnails/Mani PreWed thumb.png" class="thumb" loading="lazy">
-          <div class="overlay">▶ Play</div>
+        <div class="video-card wedding" role="button" tabindex="0" data-vimeo="1175862897" aria-label="Play: Mani pre-wedding film">
+          <iframe class="preview-video" data-src="https://player.vimeo.com/video/1175862897?controls=0&muted=1&loop=1" title="Preview: Mani pre-wedding film" tabindex="-1" aria-hidden="true" frameborder="0" allow="autoplay; fullscreen"></iframe>
+          <img src="Thumbnails/Mani PreWed thumb.png" class="thumb" alt="Mani pre-wedding film thumbnail" loading="lazy">
+          <div class="overlay" aria-hidden="true">▶ Play</div>
         </div>
 
-        <div class="video-card wedding" onclick="openVimeo('1175705551')">
-          <iframe class="preview-video" src="https://player.vimeo.com/video/1175705551?controls=0&muted=1&loop=1" frameborder="0" allow="autoplay; fullscreen" loading="lazy"></iframe>
-          <img src="Thumbnails/N&N PREWED thumb.jpg" class="thumb" loading="lazy">
-          <div class="overlay">▶ Play</div>
+        <div class="video-card wedding" role="button" tabindex="0" data-vimeo="1175705551" aria-label="Play: N&N pre-wedding film">
+          <iframe class="preview-video" data-src="https://player.vimeo.com/video/1175705551?controls=0&muted=1&loop=1" title="Preview: N&N pre-wedding film" tabindex="-1" aria-hidden="true" frameborder="0" allow="autoplay; fullscreen"></iframe>
+          <img src="Thumbnails/N&N PREWED thumb.jpg" class="thumb" alt="N&N pre-wedding film thumbnail" loading="lazy">
+          <div class="overlay" aria-hidden="true">▶ Play</div>
         </div>
 
       </div>
@@ -67,22 +81,22 @@
       <h3 class="section-title">Reels</h3>
       <div class="portfolio-grid reels-grid">
 
-        <div class="video-card reels" onclick="openVimeo('1175864359')">
-          <iframe class="preview-video" src="https://player.vimeo.com/video/1175864359?controls=0&muted=1&loop=1" frameborder="0" allow="autoplay; fullscreen" loading="lazy"></iframe>
-          <img src="Thumbnails/thumb1.png" class="thumb" loading="lazy">
-          <div class="overlay">▶ Play</div>
+        <div class="video-card reels" role="button" tabindex="0" data-vimeo="1175864359" aria-label="Play: Instagram reel 1">
+          <iframe class="preview-video" data-src="https://player.vimeo.com/video/1175864359?controls=0&muted=1&loop=1" title="Preview: Instagram reel 1" tabindex="-1" aria-hidden="true" frameborder="0" allow="autoplay; fullscreen"></iframe>
+          <img src="Thumbnails/thumb1.png" class="thumb" alt="Instagram reel 1 thumbnail" loading="lazy">
+          <div class="overlay" aria-hidden="true">▶ Play</div>
         </div>
 
-        <div class="video-card reels" onclick="openVimeo('1175861319')">
-          <iframe class="preview-video" src="https://player.vimeo.com/video/1175861319?controls=0&muted=1&loop=1" frameborder="0" allow="autoplay; fullscreen" loading="lazy"></iframe>
-          <img src="Thumbnails/Thumb2.jpg" class="thumb" loading="lazy">
-          <div class="overlay">▶ Play</div>
+        <div class="video-card reels" role="button" tabindex="0" data-vimeo="1175861319" aria-label="Play: Instagram reel 2">
+          <iframe class="preview-video" data-src="https://player.vimeo.com/video/1175861319?controls=0&muted=1&loop=1" title="Preview: Instagram reel 2" tabindex="-1" aria-hidden="true" frameborder="0" allow="autoplay; fullscreen"></iframe>
+          <img src="Thumbnails/Thumb2.jpg" class="thumb" alt="Instagram reel 2 thumbnail" loading="lazy">
+          <div class="overlay" aria-hidden="true">▶ Play</div>
         </div>
 
-        <div class="video-card reels" onclick="openVimeo('1175674482')">
-          <iframe class="preview-video" src="https://player.vimeo.com/video/1175674482?controls=0&muted=1&loop=1" frameborder="0" allow="autoplay; fullscreen" loading="lazy"></iframe>
-          <img src="Thumbnails/thumb3.jpg" class="thumb" loading="lazy">
-          <div class="overlay">▶ Play</div>
+        <div class="video-card reels" role="button" tabindex="0" data-vimeo="1175674482" aria-label="Play: Instagram reel 3">
+          <iframe class="preview-video" data-src="https://player.vimeo.com/video/1175674482?controls=0&muted=1&loop=1" title="Preview: Instagram reel 3" tabindex="-1" aria-hidden="true" frameborder="0" allow="autoplay; fullscreen"></iframe>
+          <img src="Thumbnails/thumb3.jpg" class="thumb" alt="Instagram reel 3 thumbnail" loading="lazy">
+          <div class="overlay" aria-hidden="true">▶ Play</div>
         </div>
 
       </div>
@@ -95,8 +109,8 @@
     <h2 class="fade-in" style="font-size:clamp(32px,5vw,56px);">Like What You See?</h2>
     <p class="fade-in">Let's clear your editing backlog so you can focus on shooting.</p>
     <div class="final-cta-buttons fade-in">
-      <a href="contact.html" class="btn">Send a Test Project</a>
-      <a href="https://wa.me/919348389850" class="btn-wa">
+      <a href="/contact" class="btn">Send a Test Project</a>
+      <a href="https://wa.me/919348389850?text=Hi%20Frame%20to%20Final%2C%20I%27d%20like%20to%20discuss%20a%20wedding%20edit." class="btn-wa" target="_blank" rel="noopener">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
         WhatsApp
       </a>
@@ -104,130 +118,114 @@
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="footer-inner">
-    <div class="footer-brand"><a href="index.html" class="logo">PRAVEEN</a><p>High-end remote editing for wedding studios and content creators.</p></div>
-    <div class="footer-col"><h4>Navigate</h4><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+    <div class="footer-brand"><a href="/" class="logo">FRAME TO FINAL</a><p>High-end remote editing for wedding studios and content creators.</p></div>
+    <div class="footer-col"><h4>Navigate</h4><a href="/portfolio">Portfolio</a><a href="/services">Services</a><a href="/about">About</a><a href="/contact">Contact</a></div>
     <div class="footer-col"><h4>Contact</h4><a href="mailto:praveenalla06@gmail.com">praveenalla06@gmail.com</a><a href="https://wa.me/919348389850">+91 93483 89850</a></div>
   </div>
-  <div class="footer-bottom"><p>&copy; 2026 Praveen Cinematics. All rights reserved.</p><span>Made with precision.</span></div>
+  <div class="footer-bottom"><p>&copy; 2026 Frame to Final. All rights reserved.</p><span>Made with precision.</span></div>
 </footer>
 
-<div id="videoModal" class="modal">
-  <span onclick="closeVideo()">×</span>
-  <video controls id="modalVideo"></video>
+<div id="videoModal" class="modal" role="dialog" aria-modal="true" aria-label="Video player">
+  <button type="button" class="modal-close" id="modalClose" aria-label="Close video">×</button>
+  <div id="modalBody" class="modal-body"></div>
 </div>
 
-<script src="https://player.vimeo.com/api/player.js"></script>
+<script src="/site.js" defer></script>
+<script src="https://player.vimeo.com/api/player.js" defer></script>
 <script>
-window.addEventListener("load", () => document.body.classList.add("loaded"));
-
-// Throttled header scroll
-let ticking = false;
-window.addEventListener("scroll", () => {
-  if (!ticking) {
-    requestAnimationFrame(() => {
-      document.querySelector("header").classList.toggle("scrolled", window.scrollY > 50);
-      ticking = false;
-    });
-    ticking = true;
-  }
-}, { passive: true });
-
-// IntersectionObserver — reveals .fade-in and .video-card elements
-const io = new IntersectionObserver((entries) => {
+// Reveal cards as they scroll into view
+const cardObserver = new IntersectionObserver((entries) => {
   entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add("show"); io.unobserve(e.target); }
+    if (e.isIntersecting) { e.target.classList.add("show"); cardObserver.unobserve(e.target); }
   });
 }, { threshold: 0.08 });
-document.querySelectorAll(".fade-in, .video-card").forEach(el => io.observe(el));
+document.querySelectorAll(".video-card").forEach(el => cardObserver.observe(el));
 
-// ─────────────────────────────────────────────────
-// Hover-to-play (desktop only)
-// CSS handles ALL thumb/overlay/video opacity — zero JS style.opacity manipulation
-// Touching style.opacity from JS would override CSS and break the fade-back transition
-// ─────────────────────────────────────────────────
-const isMobile = window.innerWidth <= 768;
-if (!isMobile) {
-  document.querySelectorAll(".video-card").forEach(card => {
-    const vid = card.querySelector(".preview-video");
-    if (!vid) return;
-
-    if (vid.tagName === "VIDEO") {
-      card.addEventListener("mouseenter", () => vid.play(), { passive: true });
-      card.addEventListener("mouseleave", () => {
-        vid.pause();
-        vid.currentTime = 0;
-        // No style.opacity here — CSS :hover removal triggers the fade-back automatically
-      }, { passive: true });
-
-    } else if (vid.tagName === "IFRAME") {
-      let player = null; // lazy-init: don't create API objects until first hover
-      card.addEventListener("mouseenter", () => {
-        if (!player) player = new Vimeo.Player(vid);
-        player.play();
-      }, { passive: true });
-      card.addEventListener("mouseleave", () => {
-        if (player) { player.pause(); player.setCurrentTime(0); }
-        // No thumb.style.opacity here — CSS handles the return fade
-      }, { passive: true });
-    }
-  });
-}
-
-// ─────────────────────────────────────────────────
-// Modal
-// ─────────────────────────────────────────────────
-function openVideo(src) {
-  const modal = document.getElementById("videoModal");
-  const video = document.getElementById("modalVideo");
-  video.src = src;
-  modal.style.display = "flex";
-  document.body.style.overflow = "hidden";
-  video.play();
-}
+// ── Modal ─────────────────────────────────────────
+const modal = document.getElementById("videoModal");
+const modalBody = document.getElementById("modalBody");
+const modalClose = document.getElementById("modalClose");
+let lastFocus = null;
 
 function openVimeo(id) {
-  const modal = document.getElementById("videoModal");
-  modal.innerHTML = `<span onclick="closeVideo()">×</span><iframe src="https://player.vimeo.com/video/${id}?autoplay=1" frameborder="0" allow="autoplay; fullscreen"></iframe>`;
+  lastFocus = document.activeElement;
+  const frame = document.createElement("iframe");
+  frame.src = "https://player.vimeo.com/video/" + id + "?autoplay=1";
+  frame.title = "Video player";
+  frame.allow = "autoplay; fullscreen";
+  frame.setAttribute("allowfullscreen", "");
+  frame.setAttribute("frameborder", "0");
+  modalBody.replaceChildren(frame);
   modal.style.display = "flex";
   document.body.style.overflow = "hidden";
+  modalClose.focus();
 }
 
 function closeVideo() {
-  const modal = document.getElementById("videoModal");
-  modal.innerHTML = `<span onclick="closeVideo()">×</span><video controls id="modalVideo"></video>`;
+  modalBody.replaceChildren();          // removing the iframe stops playback
   modal.style.display = "none";
-  document.body.style.overflow = "auto";
+  document.body.style.overflow = "";
+  if (lastFocus) lastFocus.focus();
 }
+const modalOpen = () => modal.style.display === "flex";
 
-// ─────────────────────────────────────────────────
-// Filter
-// ─────────────────────────────────────────────────
-function filterSelection(cat, btn) {
-  const cinematic = document.getElementById("cinematicWrapper");
-  const reels = document.getElementById("reelsWrapper");
-  cinematic.style.display = (cat === "reels") ? "none" : "block";
-  reels.style.display = (cat === "wedding") ? "none" : "block";
-  // Re-show all elements after filter
-  document.querySelectorAll(".fade-in, .video-card").forEach(el => el.classList.add("show"));
-  document.querySelectorAll(".filters button").forEach(b => b.classList.remove("active"));
-  btn.classList.add("active");
-}
-
-// ─────────────────────────────────────────────────
-// Mobile menu — close on outside click
-// ─────────────────────────────────────────────────
-function toggleMenu() {
-  document.getElementById("navMenu").classList.toggle("active");
-}
-document.addEventListener("click", (e) => {
-  const nav = document.getElementById("navMenu");
-  const toggle = document.querySelector(".menu-toggle");
-  if (nav && toggle && !nav.contains(e.target) && !toggle.contains(e.target)) {
-    nav.classList.remove("active");
-  }
+modalClose.addEventListener("click", closeVideo);
+modal.addEventListener("click", (e) => { if (e.target === modal) closeVideo(); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && modalOpen()) closeVideo();
+  // Keep keyboard focus inside the dialog
+  if (e.key === "Tab" && modalOpen()) { e.preventDefault(); modalClose.focus(); }
 });
+document.addEventListener("focusin", (e) => {
+  if (modalOpen() && !modal.contains(e.target)) modalClose.focus();
+});
+
+// ── Cards: click / keyboard open, hover preview (desktop) ──
+// The Vimeo preview iframe is only loaded the first time a card is hovered,
+// so the page does not pull six video players on load.
+const canHover = window.matchMedia("(hover: hover) and (min-width: 769px)").matches;
+
+document.querySelectorAll(".video-card").forEach(card => {
+  const open = () => openVimeo(card.dataset.vimeo);
+  card.addEventListener("click", open);
+  card.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+  });
+
+  if (!canHover) return;
+  const frame = card.querySelector(".preview-video");
+  let player = null, hovering = false;
+
+  card.addEventListener("mouseenter", () => {
+    if (typeof Vimeo === "undefined") return;
+    hovering = true;
+    if (!frame.src) frame.src = frame.dataset.src;
+    if (!player) player = new Vimeo.Player(frame);
+    player.ready().then(() => { if (hovering) player.play(); }).catch(() => {});
+  }, { passive: true });
+
+  card.addEventListener("mouseleave", () => {
+    hovering = false;
+    if (player) player.pause().then(() => player.setCurrentTime(0)).catch(() => {});
+  }, { passive: true });
+});
+
+// ── Filter ────────────────────────────────────────
+function filterSelection(cat, btn) {
+  document.getElementById("cinematicWrapper").style.display = (cat === "reels") ? "none" : "block";
+  document.getElementById("reelsWrapper").style.display = (cat === "wedding") ? "none" : "block";
+  document.querySelectorAll(".video-card").forEach(el => el.classList.add("show"));
+  document.querySelectorAll(".filters button").forEach(b => {
+    b.classList.remove("active");
+    b.setAttribute("aria-pressed", "false");
+  });
+  btn.classList.add("active");
+  btn.setAttribute("aria-pressed", "true");
+}
 </script>
 </body>
 </html>
